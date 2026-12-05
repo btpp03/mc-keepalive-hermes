@@ -29,8 +29,8 @@ jobs:
         run: npm ci --no-audit --no-fund
       - name: hold session
         env:
-          MC_HOST: btppmc.mcsh.gg
+          MC_HOST: stemuno.mrlmc.xyz
           MC_PORT: "25565"
-          MC_USER: keepalive
+          MC_USER: TAGA BANTAY NG MUNDO
           MAX_MINUTES: "330"
         run: node bot.js
